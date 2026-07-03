@@ -1,84 +1,55 @@
+/* --- BRAND TYPOGRAPHY --- */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f9;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+    font-family: 'Montserrat', sans-serif;
     margin: 0;
-}
-
-.game-container {
-    background-color: white;
-    width: 100%;
-    max-width: 500px;
-    height: 80vh;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 0;
     display: flex;
     flex-direction: column;
-    overflow: hidden;
+    min-height: 100vh;
 }
 
-header {
-    background-color: #ffcc00; /* charity: water yellow */
-    padding: 15px;
+/* --- DIFFICULTY MENU STYLES --- */
+#difficulty-menu {
     text-align: center;
-    z-index: 10;
+    margin: 15px 0;
+    padding: 10px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
 }
 
-h1 { margin: 0 0 10px 0; font-size: 24px; }
-
-.stats {
-    display: flex;
-    justify-content: space-around;
-    font-weight: bold;
-    font-size: 18px;
-    margin-bottom: 10px;
-}
-
-button {
-    padding: 10px 15px;
+#difficulty-menu button {
+    padding: 10px 18px;
     margin: 0 5px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #333;
+    color: #fff;
     border: none;
-    border-radius: 5px;
-    background-color: #222;
-    color: white;
-    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+/* charity: water style yellow highlight for the buttons */
+#difficulty-menu button:hover {
+    background-color: #fca311; 
+}
+
+/* --- BRAND FOOTER STYLES --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #111111;
+    color: #ffffff;
+    margin-top: auto; /* Pushes the footer to the bottom of the page */
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #fca311; /* Signature charity: water yellow accent color */
+    text-decoration: none;
     font-weight: bold;
 }
 
-button:hover { background-color: #444; }
-
-#feedback-msg {
-    margin-top: 10px;
-    font-size: 14px;
-    font-weight: bold;
-    height: 20px;
-}
-
-#play-area {
-    flex-grow: 1;
-    position: relative;
-    background-color: #e0f7fa;
-    overflow: hidden;
-}
-
-/* Drop Styles */
-.drop {
-    position: absolute;
-    width: 30px;
-    height: 40px;
-    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
-    cursor: pointer;
-    animation: fall linear forwards;
-}
-
-.clean { background-color: #00BFFF; }
-.dirty { background-color: #8B4513; }
-
-/* Fall animation */
-@keyframes fall {
-    0% { top: -50px; }
-    100% { top: 100%; }
+footer a:hover {
+    text-decoration: underline;
 }
