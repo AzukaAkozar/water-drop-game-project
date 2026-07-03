@@ -3,30 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>charity: water - Water Drop Game</title>
+    <title>Water Drop Game</title>
+    <!-- --- BRANDING: Google Font Link to mimic charity: water font --- -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
-    <!-- Confetti Library for LevelUp -->
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 </head>
 <body>
+
+    <!-- Your existing game wrapper/container should be around here -->
     <div class="game-container">
-        <header>
-            <h1>Water Drop</h1>
-            <div class="stats">
-                <p>Score: <span id="score">0</span></p>
-                <p>Time: <span id="time">30</span>s</p>
-            </div>
-            <div class="controls">
-                <button id="start-btn">Start Game</button>
-                <button id="reset-btn">Reset</button>
-            </div>
-            <p id="feedback-msg">Collect clean drops. Avoid dirty water!</p>
-        </header>
         
-        <!-- The area where drops fall -->
+        <!-- --- DIFFICULTY MODES: Add these buttons near your existing controls --- -->
+        <div id="difficulty-menu">
+            <h3>Select Difficulty to Play:</h3>
+            <button onclick="setDifficulty('easy')">Easy Mode</button>
+            <button onclick="setDifficulty('normal')">Normal Mode</button>
+            <button onclick="setDifficulty('hard')">Hard Mode</button>
+        </div>
+
+        <!-- Your existing score, time, play-area, and original buttons go here -->
+        <div class="stats">
+            <p>Score: <span id="score">0</span></p>
+            <p>Time Left: <span id="time">30</span>s</p>
+        </div>
+        <div id="feedback-msg">Click a difficulty mode to start!</div>
+        
         <div id="play-area"></div>
+
+        <div class="controls">
+            <button id="start-btn">Start (Normal)</button>
+            <button id="reset-btn">Reset</button>
+        </div>
     </div>
 
+    <!-- --- BRANDING FOOTER: Required charity: water links --- -->
+    <footer>
+        <p>Learn more about the water crisis at <a href="https://www.charitywater.org/" target="_blank">charity: water</a>.</p>
+        <p>Help bring clean water to communities: <a href="https://www.charitywater.org/donate" target="_blank">Donate Here</a>.</p>
+    </footer>
+
+    <!-- Canvas Confetti Library (for your existing win celebration) -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
